@@ -4,7 +4,8 @@ Create a blog page to express your opinions in a stylistic form
 
 ## Steps
 
-1. Create an html page with the boilerplate code named `index.html`.
+1. Create a new folder with your name or blog name. `Blog-Azim`.
+2. Create an html page with the boilerplate code named `index.html`.
 2. Create `style.css` and link it with the `index.html`.
 3. Import two fonts from [google fonts](https://fonts.google.com/) one font will be used for headings and another for other text.
 4. Apply `font-family` style to all the heading tags to use the new heading tag.
